@@ -1,0 +1,190 @@
+[
+  {
+    "id": 1,
+    "name": "Vegetable Egg Sandwich",
+    "description": "A quick filling sandwich using common fridge ingredients.",
+    "ingredients": [
+      "egg",
+      "bread",
+      "tomato",
+      "onion"
+    ],
+    "prep_time": 15,
+    "calories": 340,
+    "protein_g": 18,
+    "diet_tags": [
+      "high-protein",
+      "dairy-free"
+    ],
+    "instructions": [
+      "Chop tomato and onion.",
+      "Beat the egg and cook it in a lightly oiled pan.",
+      "Toast the bread, add the cooked egg and vegetables, then serve."
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Chickpea Tomato Salad",
+    "description": "A no-cook meal with plant protein and fresh vegetables.",
+    "ingredients": [
+      "chickpeas",
+      "tomato",
+      "onion",
+      "lemon"
+    ],
+    "prep_time": 10,
+    "calories": 310,
+    "protein_g": 14,
+    "diet_tags": [
+      "vegan",
+      "vegetarian",
+      "dairy-free",
+      "gluten-free"
+    ],
+    "instructions": [
+      "Drain and rinse cooked chickpeas.",
+      "Chop tomato and onion.",
+      "Mix with lemon juice, salt and pepper."
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Paneer Vegetable Wrap",
+    "description": "A protein-rich vegetarian wrap.",
+    "ingredients": [
+      "paneer",
+      "roti",
+      "capsicum",
+      "onion"
+    ],
+    "prep_time": 20,
+    "calories": 430,
+    "protein_g": 23,
+    "diet_tags": [
+      "vegetarian",
+      "high-protein"
+    ],
+    "instructions": [
+      "Crumble paneer and chop vegetables.",
+      "Saute onion and capsicum, then add paneer and spices.",
+      "Fill a roti, roll it and serve."
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Peanut Banana Toast",
+    "description": "A fast breakfast with energy from banana and peanuts.",
+    "ingredients": [
+      "bread",
+      "peanut butter",
+      "banana"
+    ],
+    "prep_time": 5,
+    "calories": 360,
+    "protein_g": 11,
+    "diet_tags": [
+      "vegetarian"
+    ],
+    "instructions": [
+      "Toast the bread.",
+      "Spread peanut butter evenly.",
+      "Top with sliced banana."
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Masala Oats",
+    "description": "A warm savory bowl with vegetables.",
+    "ingredients": [
+      "oats",
+      "onion",
+      "tomato",
+      "peas"
+    ],
+    "prep_time": 15,
+    "calories": 290,
+    "protein_g": 10,
+    "diet_tags": [
+      "vegan",
+      "vegetarian",
+      "dairy-free"
+    ],
+    "instructions": [
+      "Chop the vegetables.",
+      "Saute onion, tomato and peas with spices.",
+      "Add oats and water; cook until soft."
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Moong Dal Chilla",
+    "description": "A savory lentil pancake with a good amount of plant protein.",
+    "ingredients": [
+      "moong dal",
+      "onion",
+      "tomato",
+      "green chilli"
+    ],
+    "prep_time": 25,
+    "calories": 320,
+    "protein_g": 18,
+    "diet_tags": [
+      "vegan",
+      "vegetarian",
+      "dairy-free",
+      "gluten-free",
+      "high-protein"
+    ],
+    "instructions": [
+      "Soak moong dal in advance and blend with water into a batter.",
+      "Mix in chopped onion, tomato and green chilli.",
+      "Spread batter on a hot pan and cook both sides."
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Chicken Rice Bowl",
+    "description": "A simple high-protein meal.",
+    "ingredients": [
+      "chicken",
+      "rice",
+      "onion",
+      "tomato"
+    ],
+    "prep_time": 30,
+    "calories": 480,
+    "protein_g": 35,
+    "diet_tags": [
+      "high-protein",
+      "dairy-free",
+      "gluten-free"
+    ],
+    "instructions": [
+      "Cook rice until tender.",
+      "Cook chicken thoroughly with onion and tomato.",
+      "Serve chicken over rice."
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Fruit Yogurt Bowl",
+    "description": "A light bowl combining fruit and yogurt.",
+    "ingredients": [
+      "yogurt",
+      "banana",
+      "apple",
+      "nuts"
+    ],
+    "prep_time": 5,
+    "calories": 260,
+    "protein_g": 9,
+    "diet_tags": [
+      "vegetarian"
+    ],
+    "instructions": [
+      "Chop the fruit.",
+      "Add yogurt to a bowl.",
+      "Top with fruit and nuts."
+    ]
+  }
+]
